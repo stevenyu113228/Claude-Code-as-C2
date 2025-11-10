@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Help Icon Hover Effect */
+.help-icon:hover {
+  transform: scale(1.05);
+  background-color: #1565c0 !important;
+  box-shadow: 0 6px 16px rgba(25, 118, 210, 0.4) !important;
+}
+
+.help-icon:hover .help-tooltip {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Table Row Hover */
+table tbody tr:hover {
+  background-color: #f8f9fa !important;
+}
+
+/* Delete Button Hover */
+button:hover {
+  transform: translateY(-1px);
+}
+
+/* Device List Delete Button Hover */
+.device-delete-btn:hover {
+  background-color: #dc3545 !important;
+  color: white !important;
+  border-color: #dc3545 !important;
+}
+
+/* Command Delete Button Hover */
+.command-delete-btn:hover {
+  background-color: #dc3545 !important;
+  color: white !important;
+  border-color: #dc3545 !important;
+}
+
+/* Textarea Focus */
+textarea:focus {
+  outline: none;
+  border-color: #1976d2 !important;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.1);
+}
+
+/* Button Hover Effects */
+button:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15) !important;
+}
